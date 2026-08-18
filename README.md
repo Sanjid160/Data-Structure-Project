@@ -1,6 +1,6 @@
 # Data-Structure-Project
 It is the 3rd semester Data Structure course project of our University named Lexicon LookUp Engine.
-It is the 3rd semester Data Structure course project of our University named Lexicon LookUp Engine. We have completed the project successfully under the supervision of our course teacher Jamilul Huq Jami sir.
+We have completed the project successfully under the supervision of our course teacher Jamilul Huq Jami sir.
 
 # Repository Outline:
 ->lexi_log.c (It is main source code file of our Project coded in C programming Language) ->lexicon_db.c (It is the Database file of our project) ->Lexicon Engine Slides (It is the PDF format file of our Presentation Slides) ->Project Report Lexicon Engine (It is the fully completed project report file in PDF format)
